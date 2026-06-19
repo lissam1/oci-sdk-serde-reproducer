@@ -1,0 +1,6 @@
+applicationType: default
+defaultPackage: oci.sdk.serde
+testFramework: junit
+sourceLanguage: java
+buildTool: gradle
+features: [app-name, gradle, http-client-test, java, java-application, junit, logback, micronaut-aot, micronaut-build, micronaut-http-validation, netty-server, oracle-cloud-httpclient-netty, oracle-cloud-sdk, properties, readme, serialization-jackson, shade, sourcegen-generator, static-resources]
